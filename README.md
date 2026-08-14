@@ -66,11 +66,38 @@ Los datos de estudiantes y cursos están definidos en arrays dentro del código 
 Persistencia solo en localStorage.
 No incluye autenticación avanzada.
 
+## Decisiones Técnicas
+
+- Migración a App.jsx
+  Se reemplazó `App.js` por `App.jsx` para mantener consistencia con la sintaxis moderna de React y facilitar la organización de componentes.
+
+- Persistencia en LocalStorage  
+  Se eligió `localStorage` como mecanismo de persistencia para simular la matrícula académica sin necesidad de un backend real. Esto permite que los datos del estudiante se mantengan entre sesiones en el navegador.
+
+- Validaciones de matrícula en frontend  
+  Se implementaron reglas de negocio directamente en la interfaz:  
+  - Solo se permiten cursos del semestre actual.  
+  - No se pueden seleccionar cursos sin cupos disponibles.  
+  - Se controla que no se exceda el máximo de créditos permitidos.
+
+- Separación de estilos  
+  Se organizaron estilos globales en `index.css` y específicos de la aplicación en `App.css`, garantizando modularidad y mantenibilidad.
+
+- Pruebas unitarias  
+  Se añadieron pruebas en `App.test.js` para validar el flujo principal: login de estudiante, selección de cursos y confirmación de matrícula.
+
+- Recursos gráficos institucionales  
+  Se incluyó el logo de la universidad y otros assets en la carpeta `public/` y `src/assets/` para reforzar la identidad visual de la aplicación.
+
+- Documentación en README
+  Se adaptó el README para describir el proyecto real, incluyendo instrucciones de instalación, IDs de prueba y limitaciones del sistema.
+
+
 ## Enlaces
 
-- Repositorio en GitHub: https://github.com/erickpertuz0422-dev/PruebaTecnica_React.git
+- Repositorio en GitHub: https://github.com/Epertuz04/PruebaTecnica_React.git
 
-- Demo en Vercel: https://prueba-tecnica-react-khaki.vercel.app/
+- Demo en Vercel: https://vercel.com/personales4/prueba-tecnica-react/4UuK2mjkMuN18E8fEbpnnEgGGdeJ
 
 ## Autor
 - Erick Pertuz
