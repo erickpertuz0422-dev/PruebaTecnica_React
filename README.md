@@ -1,70 +1,76 @@
-# Getting Started with Create React App
+# Sistema de Matrícula Académica (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Resumen
+Aplicación web desarrollada en React que permite a un estudiante iniciar sesión con su ID, seleccionar cursos del semestre actual, validar cupos y créditos, y confirmar la matrícula.  
+La matrícula confirmada se guarda en **localStorage** y los cursos quedan bloqueados.
 
-## Available Scripts
+## Tecnologías
+- React 18
+- Node.js 16+
+- CSS (App.css, index.css)
+- localStorage para persistencia
+- Jest + React Testing Library para pruebas
 
-In the project directory, you can run:
+## Instalación
+Clona el repositorio y ejecuta:
 
-### `npm start`
+-pm install
+npm start
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Uso
 
-### `npm test`
+- Ingresa el ID de estudiante en el formulario de inicio de sesión.
+- Selecciona cursos disponibles del semestre actual.
+- Verifica que no excedas el límite de créditos permitidos.
+- Haz clic en Confirmar matrícula.
+- Se mostrará un resumen con los cursos seleccionados y el total de créditos.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Estudiantes de prueba
 
-### `npm run build`
+Puedes iniciar sesión con los siguientes IDs:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- 101  Juan Pérez 
+- 202  María Gómez 
+- 303  Carlos Ruiz 
+- 404  Ana Torres 
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Validaciones implementadas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Solo cursos del semestre del estudiante.
+- No se permiten cursos sin cupos.
+- No exceder créditos permitidos.
+- Bloqueo si el estudiante no está matriculado.
+- Una vez confirmada la matrícula, los cursos quedan deshabilitados.
 
-### `npm run eject`
+## Pruebas
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Ejecuta los tests con:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- npm test
+Se valida el flujo de login, selección de cursos, confirmación y guardado en localStorage.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Estructura del proyecto
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- src/App.jsx  lógica principal de login, selección y confirmación.
 
-## Learn More
+- src/App.css  estilos de la aplicación.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- src/index.js  punto de entrada.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- src/App.test.js  pruebas automatizadas.
 
-### Code Splitting
+## Limitaciones
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Los datos de estudiantes y cursos están definidos en arrays dentro del código (no hay backend real).
+Persistencia solo en localStorage.
+No incluye autenticación avanzada.
 
-### Analyzing the Bundle Size
+## Enlaces
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Repositorio en GitHub: https://github.com/erickpertuz0422-dev/PruebaTecnica_React.git
 
-### Making a Progressive Web App
+- Demo en Vercel: https://prueba-tecnica-react-khaki.vercel.app/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Autor
+- Erick Pertuz
